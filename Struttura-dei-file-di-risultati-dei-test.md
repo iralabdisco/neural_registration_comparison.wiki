@@ -1,4 +1,3 @@
-# Struttura risultati test
 I risultati dell'esecuzione di un algoritmo sul benchmark sono strutturati come segue.
 * Un file per ogni sequenza, chiamato `<nome_sequenza>_[local|global]_result.txt`. Ad esempio: `gazebo_summer_local_result.txt`. I nomi delle sequenze sono gli stessi dei file contententi i problemi di registration nel benchmark.
 * Ogni file *_result.txt sarà così composto:
@@ -15,3 +14,5 @@ t4  t5  t6  t7
 t8  t9  t10 t11
 t12 t13 t14 t15
 ```
+
+[Esempio di file di risultati](https://github.com/iralabdisco/neural_registration_comparison/blob/1bdbdf4c31726163233f1aa37eede4bc13b4aabc/results/example_result.txt)
