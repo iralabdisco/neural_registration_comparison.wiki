@@ -1,7 +1,6 @@
 Testiamo solo algoritmo correspondence-based perché gli altri sono poco indicati per il nostro tipo di problemi. Estraendo un singolo vettore feature per point cloud, infatti difficilmente si potranno allineare point cloud con una sovrapposizione non totale, perché o due vettori corrispondenti saranno molto diversi. 
 
 * 3DMatch
-* SDV
 * DeepVCP (sembra essere solo local)
 * 3DFeat-Net
 * PPFNet
