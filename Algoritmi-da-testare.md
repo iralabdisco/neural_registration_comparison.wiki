@@ -6,5 +6,6 @@ Testiamo solo algoritmo correspondence-based perché gli altri sono poco indicat
 * PPFNet
 * DCP (dicono che probabilmente non funzionerà su scene, ma solo su singoli oggetti, per via del numero di punti)
 * 3DSmoothNet
+* GenReg
 
 Gli approcci che non siano end-to-end, verranno testati usando la distanza L2 e un kdtree per cercare le corrispondenze e TEASER++ e Fast Global Registration per stimare la trasformazione dalle corrispondenze (parametri da definire).
