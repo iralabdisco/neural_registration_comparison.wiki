@@ -11,7 +11,9 @@ Testiamo solo algoritmo correspondence-based perché gli altri sono poco indicat
 * RGM
 * RPM-Net
 * DeepGRM
+* PointGMM
+* CorsNet
 
-Sugli ultimi tre ho dei dubbi perché mostrano solo esperimenti su singoli oggetti, invece che su scene complesse.
+Sugli ultimi cinque ho dei dubbi perché mostrano solo esperimenti su singoli oggetti, invece che su scene complesse.
 
 Gli approcci che non siano end-to-end, verranno testati usando la distanza L2 e un kdtree per cercare le corrispondenze e TEASER++ e Fast Global Registration per stimare la trasformazione dalle corrispondenze (parametri da definire).
