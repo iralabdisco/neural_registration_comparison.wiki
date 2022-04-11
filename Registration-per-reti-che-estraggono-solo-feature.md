@@ -15,3 +15,53 @@ x, y, z, feature1, feature2, ... , featureN
 [Esempio file features](https://github.com/iralabdisco/neural_registration_comparison/blob/main/results/example_features.csv)
 
 Nella cartella [registration_from_extracted_features](https://github.com/iralabdisco/neural_registration_comparison/tree/main/registration_from_extracted_features) si trovano gli script per effettuare la registration con i 3 algoritmi.
+
+## RANSAC
+
+Specificare i parametri nel file ```run_ransac_benchmark_global.py``` ed eseguirlo.
+
+Parametri in uso:
+
+```
+MAX_CORRESPONDENCE_DISTANCE = VOXEL_SIZE * 1.5
+ESTIMATION_METHOD = "TransformationEstimationPointToPoint"
+RANSAC_N = 3
+RANSAC_CONFIDENCE = 0.999
+RANSAC_MAX_ITERATION = 100000
+```
+
+## Fast Global Registration
+
+Specificare i parametri nel file ```run_fgr_benchmark_global.py``` ed eseguirlo.
+
+Parametri in uso:
+
+```
+DECREASE_MU = True
+DIVISION_FACTOR = 1.4
+ITERATION_NUMBER = 150
+MAXIMUM_CORRESPONDENCE_DISTANCE = VOXEL_SIZE * 0.5
+MAXIMUM_TUPLE_COUNT = 1000
+TUPLE_SCALE = 0.95
+TUPLE_TEST = True
+USE_ABSOLUTE_SCALE = False
+```
+
+## TEASER
+
+Specificare i parametri nel file ```run_teaser_benchmark_global.py``` ed eseguirlo.
+
+Parametri in uso:
+
+```
+CBAR2=1
+NOISE_BOUND=0.1 #voxel size
+ESTIMATE_SCALING= False
+ROTATION_ESTIMATION_ALGORITHM='GNC_TLS'
+ROTATION_GNC_FACTOR=1.4
+ROTATION_MAX_ITERATIONS=100
+ROTATION_COST_THRESHOLD=1e-12
+ROTATION_TIM_GRAPH='CHAIN'
+INLIER_SELECTION_MODE='PMC_EXACT'
+KCORE_HEURISTIC_THRESHOLD=0.5
+```
