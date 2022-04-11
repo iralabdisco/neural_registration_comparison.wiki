@@ -16,7 +16,12 @@ x, y, z, feature1, feature2, ... , featureN
 
 Nella cartella [registration_from_extracted_features](https://github.com/iralabdisco/neural_registration_comparison/tree/main/registration_from_extracted_features) si trovano gli script per effettuare la registration con i 3 algoritmi.
 
-## RANSAC
+Per utilizzare i 3 script è necessario aver installato open3d e per utilizzare TEASER è necessario averlo installato.
+È disponibile un'immagine docker con i requirements già installati: https://hub.docker.com/repository/docker/fdila/registration_from_features
+
+## Algoritmi 
+
+### RANSAC
 
 Specificare i parametri nel file ```run_ransac_benchmark_global.py``` ed eseguirlo.
 
@@ -30,7 +35,7 @@ RANSAC_CONFIDENCE = 0.999
 RANSAC_MAX_ITERATION = 100000
 ```
 
-## Fast Global Registration
+### Fast Global Registration
 
 Specificare i parametri nel file ```run_fgr_benchmark_global.py``` ed eseguirlo.
 
@@ -47,7 +52,7 @@ TUPLE_TEST = True
 USE_ABSOLUTE_SCALE = False
 ```
 
-## TEASER
+### TEASER
 
 Specificare i parametri nel file ```run_teaser_benchmark_global.py``` ed eseguirlo.
 
