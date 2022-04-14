@@ -1,6 +1,6 @@
 Codice per DCP: https://github.com/fdila/dcp_benchmark
 
-Immagine Docker: TODO
+Immagine Docker: https://hub.docker.com/repository/docker/fdila/dcp_benchmark
 
 La rete è stata scartata per il troppo utilizzo di memoria.
 
