@@ -1,6 +1,10 @@
 Vengono usati RANSAC, TEASER++ e Fast Global Registration per registrare le pointcloud a partire dalle feature estratte dalle reti.
 
-Per usare gli algoritmi salvare le feature estrette nel seguente modo:
+Per usare gli algoritmi si possono salvare le feature estratte o in file .npz (modalità consigliata) o in file .csv.
+
+## Salvataggio feature
+
+### Salvataggio in csv
 
 - Per ogni point cloud salvare le feature estratte in un file csv, in cui le prime tre colonne sono le coordinate del punto e le successive sono le features estratte:
 
@@ -14,12 +18,25 @@ x, y, z, feature1, feature2, ... , featureN
 
 [Esempio file features](https://github.com/iralabdisco/neural_registration_comparison/blob/main/results/example_features.csv)
 
+### Salvataggio in npz
+
+- Per ogni point cloud salvare le feature estratte in un file ,npz:
+
+```
+np.savez_compressed("path/file.npz", xyz_down=xyz_down, features=features.detach().cpu().numpy())
+```
+dove xyz_down è l'array dei punti e features è l'array delle features estratte.
+
+- Per ogni problema salvare in una cartella i file npz delle point cloud source come `id.npz` e i file npz delle point cloud target come `target.npz` dove id è l'id del problema e target è il filename della point cloud target.
+
+[Esempio file features](https://github.com/iralabdisco/neural_registration_comparison/blob/main/results/example_features.npz)
+
+## Algoritmi 
+
 Nella cartella [registration_from_extracted_features](https://github.com/iralabdisco/neural_registration_comparison/tree/main/registration_from_extracted_features) si trovano gli script per effettuare la registration con i 3 algoritmi.
 
 Per utilizzare i 3 script è necessario aver installato open3d e per utilizzare TEASER è necessario averlo installato.
 È disponibile un'immagine docker con i requirements già installati: https://hub.docker.com/repository/docker/fdila/registration_from_features
-
-## Algoritmi 
 
 ### RANSAC
 
