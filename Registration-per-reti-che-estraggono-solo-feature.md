@@ -20,12 +20,12 @@ x, y, z, feature1, feature2, ... , featureN
 
 ### Salvataggio in npz
 
-- Per ogni point cloud salvare le feature estratte in un file ,npz:
+- Per ogni point cloud salvare le feature estratte in un file .npz (NON compresso):
 
 ```
-np.savez_compressed("path/file.npz", xyz_down=xyz_down, features=features.detach().cpu().numpy())
+np.savez("path/file.npz", xyz_down=xyz_down, features=features.detach().cpu().numpy())
 ```
-dove xyz_down è l'array dei punti e features è l'array delle features estratte.
+dove xyz_down è l'array dei punti con shape (3, n) e features è l'array delle features estratte con shape (n, n_dim).
 
 - Per ogni problema salvare in una cartella i file npz delle point cloud source come `id.npz` e i file npz delle point cloud target come `target.npz` dove id è l'id del problema e target è il filename della point cloud target.
 
