@@ -7,7 +7,7 @@ Testiamo solo algoritmo correspondence-based perché gli altri sono poco indicat
 * 3DFeat-Net: [https://github.com/yewzijian/3DFeatNet](https://github.com/yewzijian/3DFeatNet)
 * PPFNet: [implementazione NON UFFICIALE](https://github.com/leoHeidel/PPFNet-tensorflow)
 * DCP (dicono che probabilmente non funzionerà su scene, ma solo su singoli oggetti, per via del numero di punti): [https://github.com/WangYueFt/dcp](https://github.com/WangYueFt/dcp)
-* 3DSmoothNet: [https://github.com/zgojcic/3DSmoothNet](https://github.com/zgojcic/3DSmoothNet)
+* [3DSmoothNet](3DSmoothNet): [https://github.com/zgojcic/3DSmoothNet](https://github.com/zgojcic/3DSmoothNet)
 * GenReg: [implementazione NON UFFICIALE](https://github.com/luciaschmid/GenReg)
 * Fully-convolutional geometric feature: [https://github.com/chrischoy/FCGF](https://github.com/chrischoy/FCGF)
 * RGM: [https://github.com/fukexue/RGM](https://github.com/fukexue/RGM)
