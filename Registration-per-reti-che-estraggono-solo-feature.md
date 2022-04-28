@@ -1,6 +1,6 @@
 Vengono usati RANSAC, TEASER++ e Fast Global Registration per registrare le pointcloud a partire dalle feature estratte dalle reti.
 
-Per usare gli algoritmi si possono salvare le feature estratte o in file .npz (modalità consigliata) o in file .csv.
+Per usare gli algoritmi si possono salvare le feature estratte o in file .npz o in file .csv (da convertire successivamente in .npz con l'utility csv2npz prensente nella repo).
 
 ## Salvataggio feature
 
