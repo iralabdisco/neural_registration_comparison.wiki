@@ -20,12 +20,12 @@ x, y, z, feature1, feature2, ... , featureN
 
 ### Salvataggio in npz
 
-- Per ogni point cloud salvare le feature estratte in un file .npz (NON compresso):
+- Per ogni point cloud salvare le feature estratte in un file .npz:
 
 ```
-np.savez("path/file.npz", xyz_down=xyz_down, features=features.detach().cpu().numpy())
+np.savez_compressed("path/file.npz", xyz_down=xyz_down, features=features.detach().cpu().numpy())
 ```
-dove xyz_down è l'array dei punti con shape (3, n) e features è l'array delle features estratte con shape (n, n_dim).
+dove xyz_down è l'array dei punti con shape (n, 3) e features è l'array delle features estratte con shape (n, n_dim).
 
 - Per ogni problema salvare in una cartella i file npz delle point cloud source come `id.npz` e i file npz delle point cloud target come `target.npz` dove id è l'id del problema e target è il filename della point cloud target.
 
@@ -33,57 +33,22 @@ dove xyz_down è l'array dei punti con shape (3, n) e features è l'array delle 
 
 ## Algoritmi 
 
-Nella cartella [registration_from_extracted_features](https://github.com/iralabdisco/neural_registration_comparison/tree/main/registration_from_extracted_features) si trovano gli script per effettuare la registration con i 3 algoritmi.
+Nella cartella [registration_from_extracted_features](https://github.com/iralabdisco/neural_registration_comparison/tree/main/registration_from_extracted_features) si trova lo per effettuare la registration con i RANSAC, Fast Global Registration o TEASER.
 
-Per utilizzare i 3 script è necessario aver installato open3d e per utilizzare TEASER è necessario averlo installato.
+Per utilizzare lo script è necessario aver installato open3d e per utilizzare TEASER è necessario averlo installato.
 È disponibile un'immagine docker con i requirements già installati: https://hub.docker.com/repository/docker/fdila/registration_from_features
 
-### RANSAC
+Nel file ```run_registration_global.py``` specificare:
 
-Specificare i parametri nel file ```run_ransac_benchmark_global.py``` ed eseguirlo.
+- L'algoritmo da utilizzare
+- Il file di configurazione contentente i parametri dell'algoritmo
+- La metrica di distanza da usare per trovare le corrispondenze
+- Il flag che indica se effettuare il filtro mutuale per le corrispondenze (ovvero se verificare che la corrispondeza source -> target sia anche la corrispondenza target -> source)
 
-Parametri in uso:
+Per ogni algoritmo è presente un file di configurazione json con i vari parametri.
 
-```
-MAX_CORRESPONDENCE_DISTANCE = VOXEL_SIZE * 1.5
-ESTIMATION_METHOD = "TransformationEstimationPointToPoint"
-RANSAC_N = 3
-RANSAC_CONFIDENCE = 0.999
-RANSAC_MAX_ITERATION = 100000
-```
+Nota sui parametri:
 
-### Fast Global Registration
-
-Specificare i parametri nel file ```run_fgr_benchmark_global.py``` ed eseguirlo.
-
-Parametri in uso:
-
-```
-DECREASE_MU = True
-DIVISION_FACTOR = 1.4
-ITERATION_NUMBER = 150
-MAXIMUM_CORRESPONDENCE_DISTANCE = VOXEL_SIZE * 0.5
-MAXIMUM_TUPLE_COUNT = 1000
-TUPLE_SCALE = 0.95
-TUPLE_TEST = True
-USE_ABSOLUTE_SCALE = False
-```
-
-### TEASER
-
-Specificare i parametri nel file ```run_teaser_benchmark_global.py``` ed eseguirlo.
-
-Parametri in uso:
-
-```
-CBAR2=1
-NOISE_BOUND=0.1 #voxel size
-ESTIMATE_SCALING= False
-ROTATION_ESTIMATION_ALGORITHM='GNC_TLS'
-ROTATION_GNC_FACTOR=1.4
-ROTATION_MAX_ITERATIONS=100
-ROTATION_COST_THRESHOLD=1e-12
-ROTATION_TIM_GRAPH='CHAIN'
-INLIER_SELECTION_MODE='PMC_EXACT'
-KCORE_HEURISTIC_THRESHOLD=0.5
-```
+- Per RANSAC settare "max_correspondence_distance" a VOXEL_SIZE * 1.5
+- Per Fast Global Registration settare "maximum_correspondence_distance" a VOXEL_SIZE*0.5
+- Per TEASER settare "noise_bound" a VOXEL_SIZE
