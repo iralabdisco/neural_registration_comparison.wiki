@@ -5,5 +5,6 @@
     - [3DFeatNet](https://github.com/iralabdisco/neural_registration_comparison/wiki/3DFeatNet)
     - [DCP](DCP)
     - [FCGF](fully-convolutional-geometric-features)
+    - [Feature Metric Registration](feature-metric-registration)
 - Utilities
     - [Result Utilites](Result-Utilites)
