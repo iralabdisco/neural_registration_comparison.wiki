@@ -1,6 +1,6 @@
 Immagine docker: https://hub.docker.com/repository/docker/fdila/fcgf_benchmark
 
-Repo: https://github.com/fdila/fcgf_benchmark
+Repo: https://github.com/iralabdisco/fcgf_benchmark
 
 Per eseguire estrarre le feature lanciare lo script ```run_fcgf_benchmark_global.py```.
 
