@@ -6,5 +6,7 @@
     - [DCP](DCP)
     - [FCGF](fully-convolutional-geometric-features)
     - [Feature Metric Registration](feature-metric-registration)
+    - [3DSmoothNet](3dsmoothnet)
+
 - Utilities
     - [Result Utilites](Result-Utilites)
