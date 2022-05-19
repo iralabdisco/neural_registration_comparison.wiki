@@ -4,5 +4,6 @@
 - [Algoritmi da testare](https://github.com/iralabdisco/neural_registration_comparison/wiki/Algoritmi-da-testare)
     - [3DFeatNet](https://github.com/iralabdisco/neural_registration_comparison/wiki/3DFeatNet)
     - [DCP](DCP)
+    - [FCGF](fully-convolutional-geometric-feature)
 - Utilities
     - [Result Utilites](Result-Utilites)
