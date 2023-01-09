@@ -6,7 +6,7 @@ Per eseguire i test lanciare lo script ```run_registration_global.py```.
 
 La rete è di tipo end-to-end, quindi restituisce direttamente il risultato della registration.
 
-## Paramteri usati
+## Parametri usati
 
 La voxel size è stata impostata a 0.1 per questioni di memoria, usando il parametro originale 0.05 non si riuscivano ad eseguire i test in quanto andava OOM.
 
