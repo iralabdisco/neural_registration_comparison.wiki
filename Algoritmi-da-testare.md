@@ -1,4 +1,4 @@
-Testiamo solo algoritmo correspondence-based perché gli altri sono poco indicati per il nostro tipo di problemi. Estraendo un singolo vettore feature per point cloud, infatti difficilmente si potranno allineare point cloud con una sovrapposizione non totale, perché i due vettori corrispondenti saranno molto diversi. 
+Testiamo solo algoritmi correspondence-based perché gli altri sono poco indicati per il nostro tipo di problemi. Estraendo un singolo vettore feature per point cloud, infatti difficilmente si potranno allineare point cloud con una sovrapposizione non totale, perché i due vettori corrispondenti saranno molto diversi. 
 
 * Predator [https://github.com/prs-eth/OverlapPredator](https://github.com/prs-eth/OverlapPredator)
 * 3DMatch: [https://github.com/andyzeng/3dmatch-toolbox](https://github.com/andyzeng/3dmatch-toolbox)
