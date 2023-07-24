@@ -1,5 +1,5 @@
-I risultati dell'esecuzione di un algoritmo sul benchmark sono strutturati come segue.
-* Un file per ogni sequenza, chiamato `<nome_sequenza>_[local|global]_result.txt`. Ad esempio: `gazebo_summer_local_result.txt`. I nomi delle sequenze sono gli stessi dei file contententi i problemi di registration nel benchmark.
+The files containing the results of the execution of an algorithm on the benchmark are structured as follows:
+* A single file for each sequence, named `<sequence_name>_[local|global]_result.txt`. For example: `gazebo_summer_local_result.txt`. I nomi delle sequenze sono gli stessi dei file contententi i problemi di registration nel benchmark.
 * Ogni file *_result.txt sarà così composto:
 ```
 #<comando lanciato>
