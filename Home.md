@@ -1,4 +1,5 @@
-* [Struttura risultati test](Struttura-dei-file-di-risultati-dei-test)
+# Assessing the Practical Applicability of Neural-Based Point Clouds Registration Algorithms: A Comparative Analysis 
+* [Results file structure](Struttura-dei-file-di-risultati-dei-test)
 * [Registration per reti che estraggono solo feature](Registration-per-reti-che-estraggono-solo-feature)
 * Utilities:
     - [Result Utilities](Result-Utilites)
