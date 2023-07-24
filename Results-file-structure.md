@@ -1,18 +1,17 @@
 The files containing the results of the execution of an algorithm on the benchmark are structured as follows:
-* A single file for each sequence, named `<sequence_name>_[local|global]_result.txt`. For example: `gazebo_summer_local_result.txt`. I nomi delle sequenze sono gli stessi dei file contententi i problemi di registration nel benchmark.
-* Ogni file *_result.txt sarà così composto:
+* A single file for each sequence, named `<sequence_name>_[local|global]_result.txt`. For example: `gazebo_summer_local_result.txt`. The sequences' names are the same of the problems files in the Point Clouds Registration Benchmark.
+* Each ```*_result.txt``` file is composed of:
 ```
-#<comando lanciato>
-#<eventuali parametri>
-id; initial_error; final_error; flops; transformation
+#<command used to launch the experiment>
+#<parameters>
+id; initial_error; final_error; transformation
 <id>; <init_error>; <final_error>; <t0> <t1> <t2> <t3> <t4> <t5> <t6> <t7> <t8> <t9> <t10> <t11> <t12> <t13> <t14> <t15>
 ```
-Le prime due righe permettono di rieseguire lo stesso identico test. Devono quindi contenere ogni parametro usato per gli esperimenti, inclusi, eventualmente il modello pre-addestrato utilizzato. `<id>` è l'id del problema di registrazione, lo stesso usato nei problem file del benchmark. `<initial_error>` è la distanza tra la source point cloud a cui è stata applicata la trasformazione iniziale e la source point cloud alla quale è stata applicata la ground truth, calcolata attraverso la metrica del benchmark. `<final_error>` è come `<initial_error>` ma è calcolata tra la trasformazione risultante e la ground truth. `<t0>...<t15>` sono i componenti della matrice di trasformazione risultato del test. La matrice 4x4 è così composta:
-```
+The first two lines allows to reproduce the same tests we originally used to produce the results. They indeed contain all the parameters and, if necessary, the pre-trained model used. `<id>` is the id of the registration problem in the Benchmark. `<initial_error>` is the distance between the source point cloud, after applying the initial misalignment and the source point cloud after applying the ground truth. The distance is calculated as defined in the Point Clouds Registration Benchmark. `<final_error>` is the same of `<initial_error>` but is calculated using the transformation estimated by the algorithm and the ground truth. `<t0>...<t15>` are the elements of the estimated transformation matrix. This 4x4 matrix is composed as following:
 t0  t1  t2  t3
 t4  t5  t6  t7
 t8  t9  t10 t11
 t12 t13 t14 t15
 ```
 
-[Esempio di file di risultati](https://github.com/iralabdisco/neural_registration_comparison/blob/1bdbdf4c31726163233f1aa37eede4bc13b4aabc/results/example_result.txt)
+[Results file example](https://github.com/iralabdisco/neural_registration_comparison/blob/1bdbdf4c31726163233f1aa37eede4bc13b4aabc/results/example_result.txt)
