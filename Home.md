@@ -2,7 +2,6 @@
 * [Results file structure](Results-file-structure)
 * [Registration per reti che estraggono solo feature](Registration-per-reti-che-estraggono-solo-feature)
 * Utilities:
-    - [Result Utilities](Result-Utilites)
-* [Elenco algoritmi da testare](Algoritmi-da-testare)
-* [Contare le floating point operations](http://www.bnikolic.co.uk/blog/python/flops/2019/09/27/python-counting-events.html)
-* [Cartella GDrive del progetto](https://drive.google.com/drive/folders/1K3zLz1BcNWxdh_j-poL2_c7NPOKWo_4n?usp=sharing)
+    - [Result Utilities](Result-Utilites)https://github.com/iralabdisco/neural_registration_comparison/wiki/_new
+* [The algorithms we tested](Algoritmi-da-testare)
+* [GDrive folder of the project (not public)](https://drive.google.com/drive/folders/1K3zLz1BcNWxdh_j-poL2_c7NPOKWo_4n?usp=sharing)
