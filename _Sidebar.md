@@ -1,5 +1,5 @@
 - [Home](https://github.com/iralabdisco/neural_registration_comparison/wiki)
-- [Result Structure](https://github.com/iralabdisco/neural_registration_comparison/wiki/Results-structure)
+- [Result File Structure](https://github.com/iralabdisco/neural_registration_comparison/wiki/Results-file-structure)
 - [Registration per reti che estraggono solo feature](Registration-per-reti-che-estraggono-solo-feature)
 - [Algoritmi da testare](https://github.com/iralabdisco/neural_registration_comparison/wiki/Algoritmi-da-testare)
     - [3DMatch](3dmatch)
