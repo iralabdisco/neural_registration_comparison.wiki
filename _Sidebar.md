@@ -5,7 +5,7 @@
     - [FPFH](FPFH)
     - ~~[3DMatch](3dmatch)~~
     - [3DFeatNet](https://github.com/iralabdisco/neural_registration_comparison/wiki/3DFeatNet)
-    - ~~[DCP](DCP)~
+    - ~~[DCP](DCP)~~
     - [FCGF](fully-convolutional-geometric-features)
     - [Feature Metric Registration](feature-metric-registration)
     - [3DSmoothNet](3dsmoothnet)
