@@ -4,11 +4,11 @@
 - Algorithms tested:
     - [FPFH](FPFH)
     - ~~[3DMatch](3dmatch)~~
+    - [3DSmoothNet](3dsmoothnet)
     - [3DFeatNet](https://github.com/iralabdisco/neural_registration_comparison/wiki/3DFeatNet)
     - ~~[DCP](DCP)~~
     - [FCGF](fully-convolutional-geometric-features)
     - [Feature Metric Registration](feature-metric-registration)
-    - [3DSmoothNet](3dsmoothnet)
     - [GeoTransformer](geotransformer)
 - Utilities
     - [Result Utilites](Result-Utilites)
