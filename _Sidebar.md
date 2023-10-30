@@ -2,12 +2,15 @@
 - [Result File Structure](https://github.com/iralabdisco/neural_registration_comparison/wiki/Results-file-structure)
 - [Registration from features (for nn that only do feature extraction/description)](Registration-from-features)
 - Algorithms tested:
-    - [3DMatch](3dmatch)
+    - [FPFH](FPFH)
+    - ~~[3DMatch](3dmatch)~~
     - [3DFeatNet](https://github.com/iralabdisco/neural_registration_comparison/wiki/3DFeatNet)
-    - [DCP](DCP)
+    - ~~[DCP](DCP)~
     - [FCGF](fully-convolutional-geometric-features)
     - [Feature Metric Registration](feature-metric-registration)
     - [3DSmoothNet](3dsmoothnet)
     - [GeoTransformer](geotransformer)
 - Utilities
     - [Result Utilites](Result-Utilites)
+    - [Memory Utilities](Memory-utilities)
+    - [Time Utilities](time-utilities)
