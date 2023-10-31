@@ -1,8 +1,7 @@
-Codice per DCP: https://github.com/iralabdisco/dcp_benchmark
+Repository DCP: https://github.com/iralabdisco/dcp_benchmark
 
-Immagine Docker: https://hub.docker.com/repository/docker/fdila/dcp_benchmark
+Docker image: https://hub.docker.com/repository/docker/fdila/dcp_benchmark
 
-La rete è stata scartata per il troppo utilizzo di memoria.
-
-La dimensione massima delle due point cloud che riusciamo a gestire con una GPU GeForce GTX 1080 Ti con 11GB di memoria è di 5350 punti ciascuna.
-Le point cloud sono salvate come tensori pytorch con elementi float32, la dimensione massima in byte è quindi di 64200 byte per point cloud.
+This network was discarded because it required too much GPU memory.
+The maximum dimension of the point clouds that we can handle using a GTX1080 Ti GPU with 11GB of memory is 5350 points.
+The point clouds are saved as pytorch tensors wiht float32 elements, the maximum dimension in bytes is 64200 bytes per point cloud
