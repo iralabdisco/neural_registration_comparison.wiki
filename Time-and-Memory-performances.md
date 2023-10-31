@@ -38,3 +38,5 @@ timestamp, memory.used [MiB]
 2023/10/18 21:40:32.491, 16 MiB
 2023/10/18 21:40:32.492, 16 MiB
 ```
+
+Note: the memory files are not uploaded to the repo because they are too big, they are stored in the gdrive folder.
