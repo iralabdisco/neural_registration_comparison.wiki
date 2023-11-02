@@ -9,6 +9,7 @@
     - ~~[DCP](DCP)~~
     - [FCGF](fully-convolutional-geometric-features)
     - [Feature Metric Registration](feature-metric-registration)
+    - [OverlapPredator](OverlapPredator)
     - [GeoTransformer](geotransformer)
 - Utilities
     - [Result Utilites](Result-Utilites)
