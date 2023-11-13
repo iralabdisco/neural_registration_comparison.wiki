@@ -1,19 +1,14 @@
-Nella cartella ```utilities/results_utils``` sono presenti due script python per gestire i file di risultati.
+In the ```utilities/results_utils``` folders there are 3 scripts to evaluate the results.
 
 ## check_result_files.py
 
-Lo script ```check_result_files.py``` permette di verificare se i file di risultati hanno il corretto numero di righe e se presentano valori NaN.
-
-Per eseguirlo lanciare ```python3 check_result_files.py /path/cartella_con_risultati```
-
+```check_result_files.py``` cheks if the results files have the correct number of rows and if they present NaN values.
 
 ## result_statistics.py
 
-Lo script ```result_statistics.py``` permette di calcolare semplici statistiche sui file di risultati.
+```result_statistics.py```  calculates some simple statistics from the results files.
 
-Per eseguirlo lanciare ```python3 result_statistics.py /path/cartella_con_risultati```. Opzionalmente si può specificare come argomento ```--output_file file_statistiche.csv``` per salvare i risultati su un file csv.
-
-Esempio di risultato:
+Example:
 
 ```
               sequence     median     0.75 Q     0.95 Q       mean    std_dev
@@ -34,3 +29,7 @@ Esempio di risultato:
                urban05   2.946621   3.771746   5.747051   2.999680   1.380879
                  Total   6.096906  12.505095  32.253036   9.918852  10.407407
 ```
+
+## residual_statistics.py
+
+`residual_statistics.py` calculates for results file the initial error, the final error, and the residual error.
