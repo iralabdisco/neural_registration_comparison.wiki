@@ -11,6 +11,7 @@
     - [Feature Metric Registration](feature-metric-registration)
     - [OverlapPredator](OverlapPredator)
     - [GeoTransformer](geotransformer)
+    - [RoReg](roreg)
 - Utilities
     - [Result Utilites](Result-Utilites)
     - [Memory Utilities](Memory-utilities)
