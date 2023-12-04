@@ -1,5 +1,5 @@
 * Predator [https://github.com/prs-eth/OverlapPredator](https://github.com/prs-eth/OverlapPredator)
-* 3DMatch: [https://github.com/andyzeng/3dmatch-toolbox](https://github.com/andyzeng/3dmatch-toolbox)
+* ~~3DMatch: [https://github.com/andyzeng/3dmatch-toolbox](https://github.com/andyzeng/3dmatch-toolbox)~~
 * ~~DeepVCP (it is a local registration algorithm)~~
 * 3DFeat-Net: [https://github.com/yewzijian/3DFeatNet](https://github.com/yewzijian/3DFeatNet)
 * PPFNet: [non official implementation](https://github.com/leoHeidel/PPFNet-tensorflow)
