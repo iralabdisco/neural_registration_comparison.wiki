@@ -1,6 +1,6 @@
 # Assessing the Practical Applicability of Neural-Based Point Clouds Registration Algorithms: A Comparative Analysis 
 * [Results file structure](Results-file-structure)
-* [Registration per reti che estraggono solo feature](Registration-per-reti-che-estraggono-solo-feature)
+* [Registration from features](https://github.com/iralabdisco/neural_registration_comparison/wiki/Registration-from-features)
 * Utilities:
     - [Result Utilities](Result-Utilites)
 * [The algorithms we considered](The-algorithms-we-considered)
