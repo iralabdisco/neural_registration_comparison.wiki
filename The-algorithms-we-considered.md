@@ -13,6 +13,8 @@
 * DeepGRM: ?
 * PointGMM: [https://github.com/amirhertz/pointgmm](https://github.com/amirhertz/pointgmm)
 * CorsNet: no implementation
+* RoReg: [https://github.com/HpWang-whu/RoReg](https://github.com/HpWang-whu/RoReg)
+* GeoTransformer: [https://github.com/qinzheng93/GeoTransformer](https://github.com/qinzheng93/GeoTransformer)
 
 
 Non end-to-end approaches are tested using the L2 distance and a kdtree to look for correspondences between features, and TEASER++, Fast Global Registration, or RANSAC to estimate the transformation from the correspondences.
